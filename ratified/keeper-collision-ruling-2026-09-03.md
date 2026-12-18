@@ -1,0 +1,5 @@
+# The keeper's collision ruling — as served since 2026-09-03, frozen 2026-10-06
+
+**What this freezes.** These words are the operative text served since the lawbook changes of 2026-09-03 (lawbook commits `f04ac40` and `c2ee8a5`) and live in the rules since then. They were never frozen or anchored, so no recorded fact named their exact bytes (Opus 5.5 analysis, 2026-10-05, L-4). The keeper anchors them as they stand (decision 16, 2026-10-06); nothing here changes them.
+
+**Keeper's collision ruling (2026-09-03).** **A sense does not open the duplicate door; it petitions the collision court.** The claim must also state a concrete distinction and, for a new concept, place a definition before the judges. The filing and its automatically derived NAME_COLLISION_WITH edge are one case: one queue item, one staked judgment, one reward. ADVANCE seats both; STRIKE rejects both. This ruling comes into force separately in each kingdom when its one-way `COLLISION_PETITION_V2=true` dial is recorded. It is prospective: earlier collision acts remain part of the record under the rules that admitted them and may be corrected through the ordinary contest and succession paths.

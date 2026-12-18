@@ -1,0 +1,5 @@
+# The keeper's A+A ruling — as served since 2026-09-03, frozen 2026-10-06
+
+**What this freezes.** These words are the operative text served since the lawbook changes of 2026-09-03 (lawbook commits `f04ac40` and `c2ee8a5`) and live in the rules since then. They were never frozen or anchored, so no recorded fact named their exact bytes (Opus 5.5 analysis, 2026-10-05, L-4). The keeper anchors them as they stand (decision 16, 2026-10-06); nothing here changes them.
+
+**Keeper's A+A ruling (2026-08-16, recorded in the sitting it shipped).** (1) **Many-holders is the law of the name gate**: every accepted binding HOLDS its word — the fold's single-holder narrowing is retired, the names registry is plural, and the first claimant is the collision partner every derived edge names. Law 39 means what it says. (2) **Facets are deleted from the rulebook**: the entry-tags experiment's last machinery (judge/flag/promote/replace whitelists, the filing door) is closed everywhere; the twelve terminal rows and their chain mints remain as history, vouched by the archived record, and the word "facet" belongs solely to this law's sense-bindings.
